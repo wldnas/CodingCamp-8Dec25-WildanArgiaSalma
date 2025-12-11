@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToDo List</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>ToDo List - WildanAS</h2>
+
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Add Here...">
+      <input type="date" id="dateInput">
+      <button onclick="addTask()">+</button>
+    </div>
+
+    <select id="filter">
+      <option value="label" disabled selected>FILTER</option>
+      <option value="all">All</option>
+      <option value="completed">Completed</option>
+      <option value="uncompleted">Uncompleted</option>
+    </select>
+      
+    <button onclick="deleteAll()" class="delete-all">DELETE ALL</button>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="taskList">
+        <tr><td colspan="4" class="no-task">No task found</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
